@@ -1,3 +1,127 @@
-<a href="journal/why-resin-turns-yellow.html">
-  Why Does Resin Turn Yellow?
-</a>
+/* Journal Page */
+
+.journal-page {
+    background-color: #f1eee8;
+    min-height: 600px;
+    padding: 65px 20px 90px;
+}
+
+.journal-content {
+    max-width: 850px;
+    margin: 0 auto;
+    padding-left: 40px;
+}
+
+.journal-content h1 {
+    font-size: 32px;
+    font-weight: normal;
+    color: #222;
+    margin-bottom: 15px;
+}
+
+.journal-intro {
+    font-size: 15px;
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 45px;
+}
+
+.journal-list {
+    padding-left: 28px;
+    margin: 0;
+}
+
+.journal-list li {
+    padding-left: 10px;
+    margin-bottom: 25px;
+    font-size: 17px;
+    line-height: 1.7;
+    color: #222;
+}
+
+.journal-list li::marker {
+    color: #222;
+}
+
+.journal-list a {
+    color: #222;
+    text-decoration: none;
+    font-weight: normal;
+    transition: color 0.2s ease;
+}
+
+.journal-list a:hover {
+    color: #987b5b;
+    text-decoration: underline;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    .journal-page {
+        padding: 45px 20px 65px;
+    }
+
+    .journal-content {
+        padding-left: 10px;
+    }
+
+    .journal-content h1 {
+        font-size: 27px;
+    }
+
+    .journal-list li {
+        font-size: 16px;
+        margin-bottom: 22px;
+    }
+
+}
+
+<main class="journal-page">
+
+    <section class="journal-content">
+
+        <h1>Resin Journal</h1>
+
+        <p class="journal-intro">
+            Thoughts, discoveries and stories from the world of resin art.
+        </p>
+
+        <ol class="journal-list">
+
+            <li>
+                <a href="journal/why-resin-turns-yellow.html">
+                    Why Does Resin Turn Yellow Over Time?
+                </a>
+            </li>
+
+            <li>
+                <a href="journal/how-to-preserve-flowers.html">
+                    How to Preserve Flowers in Resin
+                </a>
+            </li>
+
+            <li>
+                <a href="journal/behind-the-scenes.html">
+                    Behind the Scenes of Handmade Resin Art
+                </a>
+            </li>
+
+            <li>
+                <a href="journal/resin-experiments.html">
+                    Resin Experiments and Lessons Learned
+                </a>
+            </li>
+
+            <li>
+                <a href="journal/custom-resin-projects.html">
+                    Turning Personal Ideas into Custom Resin Art
+                </a>
+            </li>
+
+        </ol>
+
+    </section>
+
+</main>
