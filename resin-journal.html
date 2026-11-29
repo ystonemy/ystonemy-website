@@ -1,14 +1,19 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Journal | YstoneMy</title>
+
+  <title>Resin Journal | YstoneMy</title>
+
+  <meta name="description" content="Explore the YstoneMy Resin Journal for insights, discoveries and stories about handmade resin art, flower preservation and creative resin projects.">
 
   <style>
-   /* Journal Page */
 
-     * {
+    /* ---------- Global ---------- */
+
+    * {
       margin: 0;
       padding: 0;
       box-sizing: border-box;
@@ -21,113 +26,9 @@
       line-height: 1.6;
     }
 
-.journal-page {
-    background-color: #f1eee8;
-    min-height: 600px;
-    padding: 65px 20px 90px;
-}
 
-.journal-content {
-    max-width: 850px;
-    margin: 0 auto;
-    padding-left: 40px;
-}
+    /* ---------- Header ---------- */
 
-.journal-content h1 {
-    font-size: 32px;
-    font-weight: normal;
-    color: #222;
-    margin-bottom: 15px;
-}
-
-.journal-intro {
-    font-size: 15px;
-    color: #555;
-    line-height: 1.8;
-    margin-bottom: 45px;
-}
-
-.journal-list {
-    padding-left: 28px;
-    margin: 0;
-}
-
-.journal-list li {
-    padding-left: 10px;
-    margin-bottom: 25px;
-    font-size: 17px;
-    line-height: 1.7;
-    color: #222;
-}
-
-.journal-list li::marker {
-    color: #222;
-}
-
-.journal-list a {
-    color: #222;
-    text-decoration: none;
-    font-weight: normal;
-    transition: color 0.2s ease;
-}
-
-.journal-list a:hover {
-    color: #987b5b;
-    text-decoration: underline;
-}
-
-/* Mobile */
-
-@media (max-width: 768px) {
-
-    .journal-page {
-        padding: 45px 20px 65px;
-    }
-
-    .journal-content {
-        padding-left: 10px;
-    }
-
-    .journal-content h1 {
-        font-size: 27px;
-    }
-
-    .journal-list li {
-        font-size: 16px;
-        margin-bottom: 22px;
-    }
-
-
-
-    /* ---------- Footer ---------- */
-    footer {
-      background: #111;
-      color: #aaa;
-      text-align: center;
-      padding: 25px;
-      font-size: 13px;
-    }
-
-    /* ---------- Responsive ---------- */
-    @media (max-width: 768px) {
-
-      header {
-        flex-direction: column;
-        gap: 15px;
-      }
-
-      nav a {
-        margin: 0 8px;
-      }
-
-  </style>
-</head>
-
-
-    
-    
-
-    /* ---------- Header（与首页一致） ---------- */
     header {
       background: #ffffff;
       padding: 20px 8%;
@@ -158,42 +59,109 @@
       color: #888;
     }
 
-     /* Search bar */
-.site-search {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-}
 
-.site-search input {
-  width: 180px;
-  padding: 9px 12px;
-  border: 1px solid #ddd;
-  border-radius: 3px;
-  font-size: 13px;
-}
+    /* ---------- Search Bar ---------- */
 
-.site-search button {
-  padding: 9px 12px;
-  border: none;
-  background: #222;
-  color: white;
-  cursor: pointer;
-  font-size: 13px;
-}
+    .site-search {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
 
-.site-search button:hover {
-  background: #555;
-}
+    .site-search input {
+      width: 180px;
+      padding: 9px 12px;
+      border: 1px solid #ddd;
+      border-radius: 3px;
+      font-size: 13px;
+    }
 
-@media (max-width: 768px) {
-  .site-search input {
-    width: 200px;
-  }
-}
+    .site-search button {
+      padding: 9px 12px;
+      border: none;
+      background: #222;
+      color: white;
+      cursor: pointer;
+      font-size: 13px;
+    }
+
+    .site-search button:hover {
+      background: #555;
+    }
 
 
-    /* ---------- Button ---------- */
+    /* ---------- Journal Page ---------- */
+
+    .journal-page {
+      background-color: #f1eee8;
+      min-height: 600px;
+      padding: 65px 20px 90px;
+    }
+
+    .journal-content {
+      max-width: 850px;
+      margin: 0 auto;
+      padding-left: 40px;
+    }
+
+    .journal-content h1 {
+      font-size: 32px;
+      font-weight: normal;
+      color: #222;
+      margin-bottom: 15px;
+    }
+
+    .journal-intro {
+      font-size: 15px;
+      color: #555;
+      line-height: 1.8;
+      margin-bottom: 45px;
+    }
+
+    .journal-list {
+      padding-left: 28px;
+      margin: 0;
+    }
+
+    .journal-list li {
+      padding-left: 10px;
+      margin-bottom: 25px;
+      font-size: 17px;
+      line-height: 1.7;
+      color: #222;
+    }
+
+    .journal-list li::marker {
+      color: #222;
+    }
+
+    .journal-list a {
+      color: #222;
+      text-decoration: none;
+      font-weight: normal;
+      transition: color 0.2s ease;
+    }
+
+    .journal-list a:hover {
+      color: #987b5b;
+      text-decoration: underline;
+    }
+
+
+    /* ---------- Back Section ---------- */
+
+    .back-section {
+      background: #f1eee8;
+      text-align: center;
+      padding: 30px 20px 65px;
+    }
+
+    .back-section p {
+      font-size: 16px;
+      color: #444;
+      margin-bottom: 18px;
+    }
+
     .button {
       display: inline-block;
       padding: 13px 28px;
@@ -208,10 +176,9 @@
       background: #555;
     }
 
-   
-
 
     /* ---------- Footer ---------- */
+
     footer {
       background: #111;
       color: #aaa;
@@ -220,7 +187,9 @@
       font-size: 13px;
     }
 
+
     /* ---------- Responsive ---------- */
+
     @media (max-width: 768px) {
 
       header {
@@ -228,120 +197,149 @@
         gap: 15px;
       }
 
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+      }
+
       nav a {
-        margin: 0 8px;
+        margin: 0 5px;
       }
 
-      .page-hero h1 {
-        font-size: 34px;
+      .site-search input {
+        width: 200px;
       }
 
-      .gallery {
-        grid-template-columns: 1fr;
+      .journal-page {
+        padding: 45px 20px 65px;
       }
 
-      .gallery-section {
-        padding: 50px 6%;
+      .journal-content {
+        padding-left: 10px;
       }
+
+      .journal-content h1 {
+        font-size: 27px;
+      }
+
+      .journal-list li {
+        font-size: 16px;
+        margin-bottom: 22px;
+      }
+
     }
+
   </style>
 </head>
 
+
 <body>
 
-  <!-- Header（与首页一致，链接指向首页锚点） -->
+  <!-- ---------- Header ---------- -->
+
   <header>
-  <div class="logo">YstoneMy</div>
 
-  <nav>
-  <a href="index.html#home">Home</a>
-  <a href="index.html#about">About</a>
-  <a href="index.html#custom">Custom</a>
-  <a href="index.html#collections">Collections</a>
-  <a href="resin-journal.html">Journal</a>
-  <a href="index.html#contact">Contact</a>
-</nav>
+    <div class="logo">YstoneMy</div>
 
-  <form class="site-search" action="search.html" method="get">
-    <input
-      type="search"
-      name="q"
-      placeholder="Search products..."
-      aria-label="Search products"
-      required
-    >
-    <button type="submit">Search</button>
-  </form>
-</header>
+    <nav>
+      <a href="index.html#home">Home</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#custom">Custom</a>
+      <a href="index.html#collections">Collections</a>
+      <a href="resin-journal.html">Journal</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+
+    <form class="site-search" action="search.html" method="get">
+
+      <input
+        type="search"
+        name="q"
+        placeholder="Search products..."
+        aria-label="Search products"
+        required
+      >
+
+      <button type="submit">Search</button>
+
+    </form>
+
+  </header>
+
+
+  <!-- ---------- Journal Content ---------- -->
 
   <main class="journal-page">
 
     <section class="journal-content">
 
-        <h1>Resin Journal</h1>
+      <h1>Resin Journal</h1>
 
-        <p class="journal-intro">
-            Thoughts, discoveries and stories from the world of resin art.
-        </p>
+      <p class="journal-intro">
+        Thoughts, discoveries and stories from the world of resin art.
+      </p>
 
-        <ol class="journal-list">
+      <ol class="journal-list">
 
-            <li>
-                <a href="journal/why-resin-turns-yellow.html">
-                    Why Does Resin Turn Yellow Over Time?
-                </a>
-            </li>
+        <li>
+          <a href="journal/why-resin-turns-yellow.html">
+            Why Does Resin Turn Yellow Over Time?
+          </a>
+        </li>
 
-            <li>
-                <a href="journal/how-to-preserve-flowers.html">
-                    How to Preserve Flowers in Resin
-                </a>
-            </li>
+        <li>
+          <a href="journal/how-to-preserve-flowers.html">
+            How to Preserve Flowers in Resin
+          </a>
+        </li>
 
-            <li>
-                <a href="journal/behind-the-scenes.html">
-                    Behind the Scenes of Handmade Resin Art
-                </a>
-            </li>
+        <li>
+          <a href="journal/behind-the-scenes.html">
+            Behind the Scenes of Handmade Resin Art
+          </a>
+        </li>
 
-            <li>
-                <a href="journal/resin-experiments.html">
-                    Resin Experiments and Lessons Learned
-                </a>
-            </li>
+        <li>
+          <a href="journal/resin-experiments.html">
+            Resin Experiments and Lessons Learned
+          </a>
+        </li>
 
-            <li>
-                <a href="journal/custom-resin-projects.html">
-                    Turning Personal Ideas into Custom Resin Art
-                </a>
-            </li>
+        <li>
+          <a href="journal/custom-resin-projects.html">
+            Turning Personal Ideas into Custom Resin Art
+          </a>
+        </li>
 
-        </ol>
+      </ol>
 
     </section>
 
-</main>
+  </main>
 
 
+  <!-- ---------- Back / CTA ---------- -->
 
-   <!-- Back / CTA -->
   <section class="back-section">
+
     <p>Interested in a custom piece?</p>
-    <a href="index.html#contact" class="button">Get in Touch</a>
+
+    <a href="index.html#contact" class="button">
+      Get in Touch
+    </a>
+
   </section>
 
 
-  <!-- Footer -->
+  <!-- ---------- Footer ---------- -->
+
   <footer>
     © 2026 YstoneMy. All Rights Reserved.
   </footer>
 
- 
 
- 
-
- 
-   
 </body>
 </html>
-  
+
